@@ -66,7 +66,10 @@ or plan-review run automatically retries the same read-only step on the next app
 that has not already failed. Configured free Hermes models/providers are kept as recovery
 routes; candidates outside the route policy are excluded, and paid API is tried last. No retry grants permission to
 spend, dispatch project stories or publish. If every eligible route fails, the project stays
-editable and can be retried after changing the planner route; it does not need to be deleted.
+editable and can be retried after changing the planner route; it does not need to be deleted. The planning card then lists
+what each route that ran answered, for example a provider's rate limit. A free model whose
+provider answers that it is no longer free is not tried again for two weeks; choose another
+Coordinator model in Settings if yours was withdrawn.
 Recovery never starts story execution or authorizes publication.
 
 ## Story assignment preference

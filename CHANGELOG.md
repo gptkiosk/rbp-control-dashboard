@@ -20,6 +20,27 @@ Internal operator notes, private hostnames and personal identifiers are omitted 
   "Local, unvetted" note under its name.
 - Reference images and planning options on the Extras step are grouped in their
   own blocks.
+- Agent tools: installers get a private `XDG_RUNTIME_DIR` inside the managed tools folder, so
+  pnpm 12 (Hermes builds its apps with it) keeps its store lock files there instead of in
+  `/tmp`. This fixes a failed Hermes update under the macOS installer restrictions in MCD; the
+  Pi's installer may write to `/tmp` and was not failing. The shared installer stays the same in
+  both products.
+
+### Fixed
+- Planning no longer keeps failing on a free model its provider has withdrawn.
+  `thinkingmachines/inkling:free` is no longer offered for free and is removed
+  from the built-in free models. When a provider answers that a free model is
+  no longer free, the dashboard stops trying that route for two weeks, moves the
+  Coordinator to another allowed route, and lists the route as hidden with that
+  reason.
+- A failed plan says why on its planning card: one line per route that was
+  tried, with what the provider answered, instead of only "Needs attention".
+- Reference images in **New project** can be added in more than one go. Picking
+  files again used to replace the earlier selection. There is now a **Choose
+  images** button and a drop area, each pick adds to the list, and a repeat, a
+  non-image or an oversized image is named and left out.
+- Agent tools: a failed install or update now reports the installer's first error line
+  together with its last lines, instead of only the last lines.
 
 ## [0.6.95] - 2026-11-30
 
