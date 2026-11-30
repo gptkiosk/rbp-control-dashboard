@@ -492,7 +492,7 @@ class AgentSpec:
     env: dict[str, str] = field(default_factory=dict)
 
     def binary(self, settings) -> str:
-        path = str(getattr(settings, self.binary_setting))
+        path = str(getattr(settings, self.binary_setting, self.id))
         if not os.path.isabs(path) or self.binary_setting not in getattr(settings, "model_fields_set", set()):
             # Nothing was found at startup. A copy installed since by the Agent tools panel is used without a restart.
             from tool_install import managed_bin
