@@ -20,6 +20,11 @@ Internal operator notes, private hostnames and personal identifiers are omitted 
   "Local, unvetted" note under its name.
 - Reference images and planning options on the Extras step are grouped in their
   own blocks.
+- Agent tools: installers get a private `XDG_RUNTIME_DIR` inside the managed tools folder, so
+  pnpm 12 (Hermes builds its apps with it) keeps its store lock files there instead of in
+  `/tmp`. This fixes a failed Hermes update under the macOS installer restrictions in MCD; the
+  Pi's installer may write to `/tmp` and was not failing. The shared installer stays the same in
+  both products.
 
 ### Fixed
 - Planning no longer keeps failing on a free model its provider has withdrawn.
@@ -34,6 +39,8 @@ Internal operator notes, private hostnames and personal identifiers are omitted 
   files again used to replace the earlier selection. There is now a **Choose
   images** button and a drop area, each pick adds to the list, and a repeat, a
   non-image or an oversized image is named and left out.
+- Agent tools: a failed install or update now reports the installer's first error line
+  together with its last lines, instead of only the last lines.
 
 ## [0.6.95] - 2026-11-30
 
