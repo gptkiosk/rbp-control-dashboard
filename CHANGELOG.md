@@ -10,6 +10,17 @@ Internal operator notes, private hostnames and personal identifiers are omitted 
 
 ## [Unreleased]
 
+### Fixed
+- Agent tools: a failed install or update now reports the installer's first error line
+  together with its last lines, instead of only the last lines.
+
+### Changed
+- Agent tools: installers get a private `XDG_RUNTIME_DIR` inside the managed tools folder, so
+  pnpm 12 (Hermes builds its apps with it) keeps its store lock files there instead of in
+  `/tmp`. This fixes a failed Hermes update under the macOS installer restrictions in MCD; the
+  Pi's installer may write to `/tmp` and was not failing. The shared installer stays the same in
+  both products.
+
 ## [0.6.95] - 2026-11-30
 
 ### Changed
