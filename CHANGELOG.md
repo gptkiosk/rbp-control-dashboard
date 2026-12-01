@@ -23,7 +23,6 @@ Internal operator notes, private hostnames and personal identifiers are omitted 
   only for what is still open and truly yours to decide, such as a missing
   detail, a spend or a publication, and never to ask you to confirm facts and
   settings you already gave in the brief or the template questions.
-
 - Time estimates learn from finished work, per model. Once three tasks have
   finished on an agent and model, a waiting task on that route shows the median
   time recent ones actually took instead of the plan's guess, and each finished
