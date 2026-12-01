@@ -10,6 +10,8 @@ Internal operator notes, private hostnames and personal identifiers are omitted 
 
 ## [Unreleased]
 
+## [0.6.96] - 2026-11-30
+
 ### Changed
 - The Coordinator route can be chosen. **Project routes** (Change…) and the
   planning options in **New project** have a Coordinator picker beside the
@@ -1483,6 +1485,7 @@ code base on a Mac; nothing in this release was tested on Raspberry Pi hardware.
 [0.6.71]: https://github.com/gptkiosk/rbp-control-dashboard/compare/v0.6.70...v0.6.71
 [0.6.70]: https://github.com/gptkiosk/rbp-control-dashboard/compare/v0.6.69...v0.6.70
 
+[0.6.96]: https://github.com/gptkiosk/rbp-control-dashboard/compare/v0.6.95...v0.6.96
 [0.6.95]: https://github.com/gptkiosk/rbp-control-dashboard/compare/v0.6.94...v0.6.95
 [0.6.94]: https://github.com/gptkiosk/rbp-control-dashboard/compare/v0.6.93...v0.6.94
 [0.6.93]: https://github.com/gptkiosk/rbp-control-dashboard/compare/v0.6.92...v0.6.93
