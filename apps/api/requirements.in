@@ -18,7 +18,7 @@ Pillow>=13.0.0
 PyYAML>=6.0
 
 # Storage (SQLite ORM and migration tool)
-sqlalchemy>=2.0.51
+sqlalchemy>=2.1.9
 alembic>=1.14
 
 # Mac metrics (CPU, disk, network, processes); macmon covers power and temperature
