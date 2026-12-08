@@ -10,7 +10,7 @@ pydantic-settings>=2.14.1
 PyJWT[crypto]==2.15.0
 cryptography>=46.0
 Pillow>=13.0.0
-PyYAML>=6.0
+PyYAML>=6.0.4
 sqlalchemy>=2.1.9
 alembic>=1.14
 psutil>=7.0
