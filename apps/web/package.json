@@ -21,7 +21,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@types/markdown-it": "14.2.0",
-    "@types/node": "^26.1.0",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/test-utils": "^2.4.11",
     "@vue/tsconfig": "^0.9.1",
