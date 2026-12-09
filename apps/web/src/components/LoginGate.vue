@@ -60,7 +60,7 @@ async function recover() {
           </form>
         </details>
       </template>
-      <footer class="small muted">© {{ year }} Raspberry Pi Control Dashboard · Bamcio LLC</footer>
+      <footer class="small muted">© {{ year }} Raspberry Pi Control Dashboard · Bamcio Ventures LLC</footer>
     </section>
   </main>
 </template>
