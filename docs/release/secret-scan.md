@@ -40,7 +40,7 @@ Checked and left in place:
 - **IP addresses** in `apps/api/tests/test_auth.py` and `test_agent_access.py` are private-range fixtures (`192.168.1.2`, `100.80.1.2`) used to test loopback-only access.
 - **Tailnet names** are `example.ts.net` fixtures.
 - **Discord IDs** are the synthetic values allowlisted in `.gitleaks.toml`.
-- **`Bamcio LLC` and `GPT Kiosk`** appear in copyright notices and the inherited footer. They are intentional attribution.
+- **`Bamcio Ventures LLC` and `GPT Kiosk`** appear in copyright notices and the inherited footer. They are intentional attribution.
 
 ## Screenshots
 

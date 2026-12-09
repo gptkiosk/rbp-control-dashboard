@@ -79,7 +79,7 @@ class Settings(BaseSettings):
     )
 
     environment: str = Field(default="local", description="local | test")
-    organization_name: str = Field(default="Bamcio LLC")
+    organization_name: str = Field(default="Bamcio Ventures LLC")
     product_name: str = Field(default="Raspberry Pi Control Dashboard")
     product_short_name: str = Field(default="RCD")
     upubhub_url: str = Field(default="https://upubhub.com", pattern=r"^(https://[a-z0-9.-]+|http://(127\.0\.0\.1|localhost)(:\d+)?)$",
